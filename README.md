@@ -77,14 +77,23 @@ Proposed 12-month targets: initial denial rate under 10%, front-end share of den
 
 ```
 hca-claims-denial-analysis/
-├── dashboard/      # HCA_Claims_Denial_Analysis.pbix (Power BI Desktop)
-├── data/           # synthetic claims, denials, payments/appeals, payers, departments (Excel)
+├── dashboard/      # Power BI reports: full team report and a two-page summary
+├── excel/          # analysis workbook: data quality, cleaning, reconciliation, KPI validation, EDA
+├── data/           # raw synthetic claims, denials, payments/appeals, payers, departments (Excel)
 ├── presentation/   # 23-slide final presentation (PDF)
 └── images/         # dashboard screenshots
 ```
 
 - 📊 **[Final presentation (PDF)](./presentation/HCA_Claims_Denial_Presentation.pdf)**
-- 🎛️ **[Power BI file](./dashboard/HCA_Claims_Denial_Analysis.pbix)**, opens in Power BI Desktop
+- 🎛️ **[Team Power BI report](./dashboard/HCA_Claims_Denial_Team_Report.pbix)**: Executive Overview, Denial Reasons, Payer Performance, Department Performance, Recovery & Unresolved, Data Quality & Validation and a payer drill-through, plus reconciliation and KPI-definition pages
+- 🎛️ **[Summary Power BI report](./dashboard/HCA_Claims_Denial_Summary.pbix)**: two pages, Claims Denial Overview and Appeals, Recovery & Unresolved (the screenshots above)
+- 📗 **[Analysis workbook](./excel/HCA_Claims_Denial_Analysis.xlsx)**: 22 sheets covering the 37 data-quality checks, cleaning log, reconciliation, KPI dictionary and validation, EDA and insights
+
+## Open the reports
+
+1. Download or clone this repository.
+2. Open either `.pbix` file in Power BI Desktop. The data is already loaded, so every page works straight away.
+3. To refresh the team report, go to **Transform data → Edit parameters** and set **DataFilePath** to the full path of `excel/HCA_Claims_Denial_Analysis.xlsx` on your computer. Then select **Refresh**.
 
 ---
 
