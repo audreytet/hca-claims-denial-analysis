@@ -4,7 +4,7 @@ Which insurance denials cost a hospital the most, which ones were preventable, a
 
 **Tools:** Excel · Power BI · Power Query · DAX
 **Scope:** 1,200 claims · $6.1M billed in 2025 · 271 denial events · 1,325 payment and appeal events · 6 payers · 8 departments
-**Team project** (group of analysts in the 10Alytics program)
+**Team project** completed with a group of analysts through Amdari
 
 ---
 
@@ -97,4 +97,4 @@ hca-claims-denial-analysis/
 
 ---
 
-<sub>Team project from the 10Alytics Health Tech Analytics program. The data is synthetic; HCA Healthcare is only the reference organisation, and none of these figures are HCA actuals. More projects: [audreytet.github.io](https://audreytet.github.io)</sub>
+<sub>Team project completed through Amdari. The data is synthetic; HCA Healthcare is only the reference organisation, and none of these figures are HCA actuals. More projects: [audreytet.github.io](https://audreytet.github.io)</sub>
