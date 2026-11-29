@@ -81,10 +81,12 @@ hca-claims-denial-analysis/
 ├── excel/          # analysis workbook: data quality, cleaning, reconciliation, KPI validation, EDA
 ├── data/           # raw synthetic claims, denials, payments/appeals, payers, departments (Excel)
 ├── presentation/   # 23-slide final presentation (PDF)
+├── report/         # written project report (Word)
 └── images/         # dashboard screenshots
 ```
 
 - 📊 **[Final presentation (PDF)](./presentation/HCA_Claims_Denial_Presentation.pdf)**
+- 📘 **[Project report (Word)](./report/HCA_Claims_Denial_Project_Report.docx)**: business understanding, project plan, data quality and cleaning, reconciliation, KPI rules, analysis, recommendations and limitations
 - 🎛️ **[Team Power BI report](./dashboard/HCA_Claims_Denial_Team_Report.pbix)**: Executive Overview, Denial Reasons, Payer Performance, Department Performance, Recovery & Unresolved, Data Quality & Validation and a payer drill-through, plus reconciliation and KPI-definition pages
 - 🎛️ **[Summary Power BI report](./dashboard/HCA_Claims_Denial_Summary.pbix)**: two pages, Claims Denial Overview and Appeals, Recovery & Unresolved (the screenshots above)
 - 📗 **[Analysis workbook](./excel/HCA_Claims_Denial_Analysis.xlsx)**: 22 sheets covering the 37 data-quality checks, cleaning log, reconciliation, KPI dictionary and validation, EDA and insights
